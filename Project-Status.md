@@ -4,7 +4,7 @@
 - [x] Identify test scripts in future that are relevant for conformance testing
 - [x] Group tests into frontend and backend tests (not necessary)
 - [x] turn them into test functions of a new future.api.tests package
-- [x] Develop top-level test functions that run all ~~frontend and~~ backend tests
+- [x] Develop top-level test functions that run all frontend and backend tests
 - [x] Validate by running all future backends of the future package through these
 
 1b. "Initial specification"
